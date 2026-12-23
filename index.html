@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-color: #f8fafc;
+            --accent-color: #38bdf8;
+            --text-secondary: #94a3b8;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding: 2rem;
+        }
+        header {
+            max-width: 800px;
+            margin: 0 auto 3rem auto;
+            text-align: center;
+        }
+        h1 {
+            font-size: 2.5rem;
+            color: var(--accent-color);
+            margin-bottom: 0.5rem;
+        }
+        p {
+            color: var(--text-secondary);
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            display: grid;
+            gap: 1.5rem;
+        }
+        .card {
+            background-color: var(--card-bg);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border: 1px solid #334155;
+            transition: transform 0.2s;
+        }
+        .card:hover {
+            transform: translateY(-3px);
+            border-color: var(--accent-color);
+        }
+        h2 {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Olá, eu sou Desenvolvedor(a)</h1>
+        <p>Bem-vindo(a) ao meu portfólio profissional construído pelo robô R2.</p>
+    </header>
+    <main class="container">
+        <section class="card">
+            <h2>Sobre Mim</h2>
+            <p>Sou entusiasta de tecnologia, focado em criar soluções eficientes e interfaces limpas.</p>
+        </section>
+        <section class="card">
+            <h2>Projetos</h2>
+            <p>Em breve, listagem dos meus principais trabalhos e códigos abertos.</p>
+        </section>
+        <section class="card">
+            <h2>Contato</h2>
+            <p>Entre em contato através do e-mail: exemplo@email.com</p>
+        </section>
+    </main>
+</body>
+</html>
